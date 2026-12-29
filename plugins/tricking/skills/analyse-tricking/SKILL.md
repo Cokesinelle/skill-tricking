@@ -47,7 +47,7 @@ Exemple, triple : pied d'appel au sol, de dos (ne compte pas) → P D P D P D P 
 
 **Départ de profil** : prendre la première face nette qui suit, P ou D, et le signaler. **Figure coupée** au début ou à la fin : ne pas la compter, écrire « coupée ».
 **Haut imprimé d'un seul côté** : le meilleur repère, le motif apparaît et disparaît à chaque tour.
-**Haut sombre ou torse caché** : visage, abdos, bras croisés devant = P ; omoplates, fesses = D ; cheveux seuls ou plantes des pieds = « ? ».
+**Haut sombre ou torse caché** : visage, abdos, bras croisés devant = P ; omoplates, fesses = D ; cheveux seuls ou plantes des pieds = « ? ». Personne de moins de 100 pixels de haut et sans repère devant/dos : « indécis ».
 **Figure très rare** (quad, triple juste après un autre gros cork) : l'annoncer seulement si la suite est nette et le temps d'accord. Sinon donner le nombre le plus bas et dire « peut-être plus ».
 
 ## Réponse attendue
@@ -76,6 +76,7 @@ L'utilisateur pratique souvent : son avis sur le nom d'une figure fait foi. Pour
 Quand on cherche « tel set up → telle figure » dans beaucoup de vidéos :
 1. Écrire les critères visibles avant de regarder : mains au sol (0, 1, 2), hauteur des jambes, axe, appel un ou deux pieds, vrilles.
 2. Lire les titres, légendes et textes à l'écran pour trier (abréviations dans regles.md), sans les prendre pour des preuves.
+   Regarder aussi ce qui suit le saut : une célébration signale souvent une grande première.
 3. Aperçu à 6 images/s. À 2 images/s, un set up passe inaperçu : « pas trouvé » n'y vaut rien.
 4. Vérifier le set up **et** la figure à 30 images/s, puis montrer le clip : vitesse normale, puis ralenti.
 5. Le set up est la figure juste avant (avec sa transition), pas la première du combo. Donner aussi le combo entier.

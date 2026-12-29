@@ -24,9 +24,9 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 
 | Set up | Repère |
 |---|---|
-| Roue, « cart » | Latérale, mains au sol, les jambes passent **au-dessus** du bassin [L] |
+| Roue, « cart » | Latérale, mains au sol, **les deux jambes** passent l'une après l'autre au-dessus du bassin [L]. Très souvent suivie d'un full (« cart full ») [C] |
 | Scoot | Bas, départ genou plié, **une** main au sol, la jambe traverse [L][C] |
-| Masterscoot | Scoot à deux mains [L] |
+| Masterscoot | Scoot à deux mains [L]. Torse penché, presque à plat ; une jambe peut monter très haut pendant que **l'autre reste pliée** contre le corps, puis retour accroupi face au sol (vu sur un exemple nommé par Cedric) |
 | Raiz | Sans les mains, sauf si on précise « touchdown » [C] |
 | Touchdown raiz, « TD raiz » | Raiz avec une main posée [L]. Set up courant des gros corks ; souvent pris à tort pour un scoot [C] |
 | Gainer switch | Salto arrière parti en swing, donc sur **une jambe**, réception sur **la même jambe** ; la suite n'est pas forcément un swing [C]. Comparer la jambe d'appel et la jambe de réception |
@@ -74,7 +74,9 @@ Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. V
 | Pris pour | C'était | Vérifier |
 |---|---|---|
 | B-twist → roue → cork → gainer → triple | 540 kick → roue → full → gainer switch → triple cork | Kick ou non dans la première figure ; après une roue, départ deux pieds = full ; jambe de réception du gainer |
-| Masterscoot → triple cork | Roue → triple full | Jambes à la verticale = roue ; elles restent basses = masterscoot. Puis départ un pied ou deux pieds |
+| Masterscoot | Roue | Une seule jambe haute et l'autre pliée = masterscoot ; les deux jambes passent en l'air = roue. La hauteur d'une seule jambe ne suffit pas |
+| Triple cork | Triple full | L'appel : une jambe, en swing = cork ; deux pieds = full, même si tout le reste est pareil [C] |
+| Masterscoot → figure → TD raiz → gainer → cork | Roue → full → mega → vanish TD raiz → gainer switch → triple cork | Personne petite à l'image : agrandir avant de nommer, sinon écrire « indécis » |
 | Scoot → cork | Roue → wrap full | Vidéo de loin : zoomer sur les mains de la première figure et l'appel de la seconde |
 | Scoot | TD raiz | Une main au sol ne suffit pas. Hanches hautes, corps renversé, jambes qui passent en l'air = TD raiz ; assis bas, jambe qui balaie près du sol = scoot. Sinon écrire « TD raiz ou scoot » et demander |
 | Scoot + vanish 900 | Roue + full | Départ un pied ou deux pieds |

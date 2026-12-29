@@ -6,10 +6,10 @@ Règles de tricking données par Cedric, trickster. Vocabulaire complété avec 
 
 ## Installer
 
-**Claude Code** : télécharge ce dépôt, puis tape :
+**Claude Code** :
 
 ```
-/plugin marketplace add <chemin du dossier>
+/plugin marketplace add Cokesinelle/skill-tricking
 /plugin install tricking@cedric-tricking
 ```
 
