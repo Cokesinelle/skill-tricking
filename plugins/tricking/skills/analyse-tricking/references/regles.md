@@ -43,6 +43,7 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 | Missleg | La jambe descend puis rebondit sans toucher le sol |
 | Wrap | La jambe extérieure passe derrière la jambe d'appui |
 | Carrythrough | Un pied, avec pivot ou pas d'ajustement |
+| Skip | Saut d'une jambe à l'autre, avec une rotation en twist de 90 à 180° [C] |
 | Punch | Deux pieds, rebond immédiat |
 | Pop | Un pied puis l'autre, départ deux pieds |
 | Vanish | Pieds posés puis décollés dans le même ordre |

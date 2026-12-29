@@ -37,7 +37,7 @@ Si la transition vue n'est pas possible depuis la stance supposée, relire l'arr
 | Reversal (Pied droit) | Hyper, Semi |
 | Reversal (Pied gauche) | Mega |
 
-Vanish, Pop : l'ordre entre parenthèses est l'ordre de pose des pieds. Skip, Redirect et Boneless n'ont pas encore de description : si on en soupçonne un, décrire et demander. Carry = probablement le carrythrough de regles.md (à confirmer).
+Vanish, Pop : l'ordre entre parenthèses est l'ordre de pose des pieds. Skip : voir regles.md. Redirect et Boneless n'ont pas encore de description : si on en soupçonne un, décrire et demander. Carry = probablement le carrythrough de regles.md (à confirmer).
 
 Redirect : Loopkicks le montre aussi après un sideswipe, donc depuis Hyper ; Cedric a noté un ajout à faire pour « sideswipe redirect TD raiz ».
 
