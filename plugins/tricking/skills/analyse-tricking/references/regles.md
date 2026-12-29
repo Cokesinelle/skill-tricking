@@ -81,6 +81,8 @@ Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. V
 
 | Pris pour | C'était | Vérifier |
 |---|---|---|
+| Cheat 540 hyper, vanish 720 | Cheat 900 hyper | Nommé par Cedric [C]. Vu sur les images : départ de face, dos, puis frappe en revenant de face, la jambe se replie et se repose. Une frappe qui part un peu avant la fin du tour reste un 900 |
+| Cheat 720 twist | Double full après une roue | Après la roue, les deux pieds sont au sol et poussent, même si l'un part un peu en dernier = full [C] |
 | Swing b-twist hyperhook | Swing cork shuriken cutter | Un swing juste avant exclut le b-twist [C] |
 | Wrap raiz | Frontswing raiz | Arrivée en semi (face au sens du combo) = frontswing ; arrivée en hyper (de dos vers l'intérieur) = wrap [C] |
 | TD raiz, masterscoot | GMS | Appel comme un raiz, tête en bas, une jambe très haute, fin basse avec les mains près du sol [C] |
