@@ -64,7 +64,7 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 | Swing 1080 | Swing (un pied) | Gauche | Gauche (hook) | Hyper | 1 | Déduit |
 | Swing 1260 | Swing (un pied) | Gauche | Droite (round) | Complete | 2 | Déduit |
 | Raiz | Raiz (un pied, sans les mains) | Droit | Aucune | Complete | 1 | Déduit |
-| SideSwipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Hyper | 1 | À confirmer : pied d'appel |
+| SideSwipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Hyper | 1 | Appel : règle de Cedric ; jambe déduite |
 | Btwist | Un pied, axe à plat | Gauche | Aucune | Complete | 1 | Déduit, pied d'appel : règle de Cedric |
 | Atwist | Un pied, comme l'aerial | Gauche | Aucune | Complete | 1 | Déduit |
 | Full | Punch ou pop (deux pieds) | les deux | Aucune | Complete | 1 | Solide |
