@@ -42,12 +42,12 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 | Swing chaîne | Plusieurs swings enchaînés, figure → swing → figure → swing [C] |
 | Missleg | La jambe descend puis rebondit sans toucher le sol |
 | Wrap | La jambe extérieure passe derrière la jambe d'appui |
-| Carrythrough | Un pied, avec pivot ou pas d'ajustement |
+| Carrythrough, « carry » | Un pied, avec pivot ou pas d'ajustement |
 | Skip | Saut d'une jambe à l'autre, avec une rotation en twist de 90 à 180° [C] |
 | Punch | Deux pieds, rebond immédiat |
 | Pop | Un pied puis l'autre, départ deux pieds |
 | Vanish | Pieds posés puis décollés dans le même ordre. Vrille à gauche : pose gauche, pose droite, lève gauche [C] |
-| Boneless | Un vanish parti de la position hyper, donc l'ordre inverse. Vrille à gauche : pose droite, pose gauche, lève droite. Vrille à droite : tout s'inverse [C] |
+| Boneless, « vanish droite gauche » | Un vanish parti de la position hyper, donc l'ordre inverse. Vrille à gauche : pose droite, pose gauche, lève droite. Vrille à droite : tout s'inverse [C] |
 | Reversal | Pieds décollés dans l'ordre inverse |
 
 ## Kicks [C]

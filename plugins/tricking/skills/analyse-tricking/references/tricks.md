@@ -25,21 +25,17 @@ Si la transition vue n'est pas possible depuis la stance supposée, relire l'arr
 | Swing | Complete, Mega |
 | Punch | Complete, Turbo |
 | Skip | Complete, Mega, Turbo |
-| Redirect | Complete |
 | Wrap | Hyper |
 | Missleg | Mega |
-| Boneless | Hyper, Semi |
-| Carry | Hyper |
+| Boneless, ou « vanish droite gauche » | Hyper, Semi |
+| Carry (carrythrough) | Hyper |
 | Vanish (Gauche droite) | Complete, Mega, Turbo |
-| Vanish (Droite gauche) | Hyper |
 | Pop (Gauche droite) | Complete, Mega |
 | Pop (Droite gauche) | Hyper, Semi |
 | Reversal (Pied droit) | Hyper, Semi |
 | Reversal (Pied gauche) | Mega |
 
-Vanish, Pop : l'ordre entre parenthèses est l'ordre de pose des pieds. Skip et Boneless : voir regles.md. Boneless et « Vanish (Droite gauche) » depuis Hyper ont le même ordre de pieds ; la différence éventuelle est à confirmer. Redirect n'a pas encore de description : si on en soupçonne un, décrire et demander. Carry = probablement le carrythrough de regles.md (à confirmer).
-
-Redirect : Loopkicks le montre aussi après un sideswipe, donc depuis Hyper ; Cedric a noté un ajout à faire pour « sideswipe redirect TD raiz ».
+Vanish, Pop : l'ordre entre parenthèses est l'ordre de pose des pieds. Descriptions : regles.md. Boneless et vanish droite gauche sont la même transition [C].
 
 ## Tricks
 
