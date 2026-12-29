@@ -46,7 +46,8 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 | Skip | Saut d'une jambe à l'autre, avec une rotation en twist de 90 à 180° [C] |
 | Punch | Deux pieds, rebond immédiat |
 | Pop | Un pied puis l'autre, départ deux pieds |
-| Vanish | Pieds posés puis décollés dans le même ordre |
+| Vanish | Pieds posés puis décollés dans le même ordre. Vrille à gauche : pose gauche, pose droite, lève gauche [C] |
+| Boneless | Un vanish parti de la position hyper, donc l'ordre inverse. Vrille à gauche : pose droite, pose gauche, lève droite. Vrille à droite : tout s'inverse [C] |
 | Reversal | Pieds décollés dans l'ordre inverse |
 
 ## Kicks [C]
