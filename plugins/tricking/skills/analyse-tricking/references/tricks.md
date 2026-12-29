@@ -88,7 +88,7 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 | Cart | Un pied, deux mains au sol | Gauche | Aucune | Hyper | 0 | Déduit |
 | Flash Kick | Punch (deux pieds) | les deux | Droite (flash) | Hyper | 0 | Déduit |
 | Butterfly Kick | Un pied, axe à plat | Gauche | Aucune (acro) | Hyper | 0 | Confirmé par Cedric |
-| GMS | Un pied, sans les mains | Droit | Droite (swipe) | Hyper | 0 | Confirmé par Cedric : Grand Master Swipe ; jambe déduite |
+| GMS | Un pied, sans les mains, axe d'aerial | Droit | Droite (swipe) | Hyper | 0 | Confirmé par Cedric : Grand Master Swipe ; jambe déduite |
 | Reversao | Un pied, deux mains au sol | Droit | Droite (scissor / axe kick) | Mega | 1 | Confirmé par Cedric |
 | Dleg | Deux pieds | les deux | Les deux ensemble | Complete | 0 | Déduit |
 | Janitor | Deux pieds, rotation à plat | les deux | Aucune | Complete | 0 | Déduit |
@@ -97,7 +97,7 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 | Arabian | Punch (deux pieds) | les deux | Aucune | Turbo | 0 | Solide |
 
 - **Confirmé par Cedric** : fait foi. **Solide** : Loopkicks et le tableau concordent. **Déduit** : logique, aucune page ne le dit ; ne pas s'en servir pour corriger quelqu'un, décrire et demander.
-- GMS = Grand Master Swipe. Webster = un front parti d'une jambe. Butterfly kick : pas vraiment un kick, une acro, l'équivalent du gainer pour le flat spin [C].
+- GMS = Grand Master Swipe : axe d'aerial, tête en bas, bassin et jambes au-dessus. Le sideswipe reste à l'horizontale, comme un raiz [C]. Webster = un front parti d'une jambe. Butterfly kick : pas vraiment un kick, une acro, l'équivalent du gainer pour le flat spin [C].
 - « Cart-off » : c'est une roue, l'appeler cart [C]. D'après le tableau, elle peut arriver en Hyper ou en Complete.
 - Pop 360 : arrivée Turbo de base ; en version hyper (« 360 hyper »), l'arrivée devient Hyper.
 - Cheat 720 (kick) et Cheat 720 twist (raiz avec une vrille de plus) sont deux figures sans rapport.

@@ -58,6 +58,7 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 - **Cheat 1260 double** : deux frappes ; cheat 1260 : une seule.
 - **720 double** : deux frappes de la même jambe, torse droit.
 - **Windex** : raiz shuriken cutter, mêmes jambes que le 720 double mais corps couché. Vrille à gauche : appel droit, deux frappes gauches. Vrille à droite : tout s'inverse.
+- **Sideswipe** : position de raiz, corps à l'**horizontale**. **GMS** (grand master swipe) : axe d'**aerial**, la tête passe en bas, le bassin et les jambes passent au-dessus.
 - **Jackknife** : deux frappes avec deux jambes différentes. Ce n'est pas un windex.
 - **Btwist hyper** : à la réception, l'autre jambe reste repliée devant.
 
@@ -78,7 +79,7 @@ Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. V
 | Pris pour | C'était | Vérifier |
 |---|---|---|
 | Boneless → b-twist | B-twist (vanish, qu'on ne cite pas) | Même ordre de pieds que le boneless, mais la figure qui suit est un b-twist [C] |
-| GMS | Sideswipe | Départ jambe droite (vrille à gauche), sans les mains, corps couché, la droite frappe tendue et se repose. Ne pas voir un tour complet en l'air ne suffit pas à écarter le sideswipe |
+| GMS | Sideswipe | L'axe : corps à l'horizontale, position de raiz = sideswipe ; tête en bas, bassin et jambes au-dessus, axe d'aerial = GMS [C]. Départ jambe droite (vrille à gauche), sans les mains, corps couché, la droite frappe tendue et se repose. Ne pas voir un tour complet en l'air ne suffit pas à écarter le sideswipe |
 | Carry 900 | Wrap 900 | Le pied d'appui après l'arrivée en hyper : il reste posé = wrap ; il fait un sursaut vers semi = carry |
 | B-twist → roue → cork → gainer → triple | 540 kick → roue → full → gainer switch → triple cork | Kick ou non dans la première figure ; après une roue, départ deux pieds = full ; jambe de réception du gainer |
 | Masterscoot | Roue | Une seule jambe haute et l'autre pliée = masterscoot ; les deux jambes passent en l'air = roue. La hauteur d'une seule jambe ne suffit pas |
