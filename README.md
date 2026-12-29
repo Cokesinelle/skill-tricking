@@ -31,5 +31,6 @@ Il peut se tromper, surtout entre cork et dub quand le torse est caché. Il doit
 
 - [La méthode](plugins/tricking/skills/analyse-tricking/SKILL.md)
 - [Les règles pour nommer les figures](plugins/tricking/skills/analyse-tricking/references/regles.md)
+- [Le catalogue : 53 tricks, stances, transitions et variations](plugins/tricking/skills/analyse-tricking/references/tricks.md)
 - [Le barème de niveau](plugins/tricking/skills/analyse-tricking/references/bareme.md)
 - [Le script qui fait les planches d'images](plugins/tricking/skills/analyse-tricking/scripts/planche.py)

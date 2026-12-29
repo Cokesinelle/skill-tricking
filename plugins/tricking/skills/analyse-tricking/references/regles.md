@@ -2,6 +2,8 @@
 
 Deux sources, dans cet ordre : **[C]** règles données par Cedric, trickster ; **[L]** [Loopkicks](https://www.loopkickstricking.com/tricktionary). Les noms varient selon les scènes : en cas de doute, décrire la figure et demander.
 
+Pour un trick précis (takeoff, jambe, stance d'arrivée) : [tricks.md](tricks.md). En cas de désaccord, les règles [C] de cette page passent avant.
+
 ## Avant de nommer
 
 Noter : sens de la vrille, pied d'appel (un ou deux pieds), jambe de chaque frappe, axe du corps, pied de réception. Si le pied d'appel est hors cadre, écrire « indéterminé ». Un titre de vidéo peut être faux.

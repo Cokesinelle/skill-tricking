@@ -16,7 +16,7 @@ Une figure n'est comptée que si les images le montrent. Un titre, une légende,
 3. **Planche fine** pour chaque figure, à 30 images/s, zoomée sur la personne : `python scripts/planche.py video.mp4 --debut 4:51 --duree 0.9 --cadre 0.5:0.6:0.25:0.2 --sortie dossier`
    Une planche par figure, de l'appel jusqu'à une demi-seconde après la réception. Si la personne sort du cadre (caméra qui suit), ajouter `--cadre-fin x:y` : le cadre glisse du début à la fin du passage.
 4. **Compter** (ci-dessous), figure par figure.
-5. **Nommer** avec [references/regles.md](references/regles.md).
+5. **Nommer** avec [references/regles.md](references/regles.md), puis vérifier l'appel, la jambe qui frappe et l'arrivée dans [references/tricks.md](references/tricks.md) (53 tricks, stances, transitions, variations).
 6. **Classer**, si demandé, avec [references/bareme.md](references/bareme.md).
 
 Le script a besoin de ffmpeg et ffprobe (PATH, `--ffmpeg dossier` ou variable `FFMPEG_DIR`). Il se trouve dans le dossier de ce skill.
@@ -35,6 +35,8 @@ Le script a besoin de ffmpeg et ffprobe (PATH, `--ffmpeg dossier` ou variable `F
 | P D P (D) | D P D (P) | 1, cork | 0,35 à 0,50 s |
 | P D P D P (D) | D P D P D (P) | 2, dub | 0,55 à 0,69 s |
 | P D P D P D P (D) | D P D P D P D (P) | 3, triple | 0,73 à 0,82 s |
+
+« Cork, dub, triple » sont ici des nombres de vrilles. Le nom dépend ensuite de l'appel : deux vrilles avec un départ deux pieds = double full.
 
 Ces temps viennent d'une trentaine de figures de quelques tricksters, à vitesse réelle : un repère, pas une loi. Entre 0,69 et 0,73 s, le temps ne dit rien. Sur un ralenti, seul le rapport entre les figures compte ; si le ralenti tombe au milieu d'une figure (corps suspendu, mouvement qui se fige), ne pas utiliser le temps.
 
