@@ -43,7 +43,7 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 
 | Trick | Takeoff | Pied d'appel | Jambe qui frappe | Stance | Vrilles | Fiabilité |
 |---|---|---|---|---|---|---|
-| Hook | Un pied | Gauche | Gauche (hook) | Hyper | 0 | À confirmer : hook sauté ou au sol ? |
+| Hook | Au sol, sans saut | Appui droit | Gauche (hook) | Hyper | 0 | Confirmé par Cedric ; jambes déduites |
 | Tornado | Cheat (un pied) | Droit | Droite (round) | Complete | 0 | Déduit |
 | Cheat 540 | Cheat (un pied) | Droit | Droite (round) | Hyper | 0 | Déduit |
 | Cheat 720 | Cheat (un pied) | Droit | Gauche (hook) | Hyper | 0 | Déduit |
@@ -63,41 +63,42 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 | Swing 900 | Swing (un pied) | Gauche | Droite (round) | Complete | 1 | Déduit |
 | Swing 1080 | Swing (un pied) | Gauche | Gauche (hook) | Hyper | 1 | Déduit |
 | Swing 1260 | Swing (un pied) | Gauche | Droite (round) | Complete | 2 | Déduit |
-| Raiz | Raiz (un pied, sans les mains) | Droit | Aucune | Complete | 1 | Appel : règle de Cedric |
-| SideSwipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Hyper | 1 | Appel : règle de Cedric ; jambe déduite |
+| Raiz | Raiz (un pied, sans les mains) | Droit | Aucune | Complete | 1 | Confirmé par Cedric |
+| SideSwipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Hyper | 1 | Confirmé par Cedric ; jambe déduite |
 | Btwist | Un pied, axe à plat | Gauche | Aucune | Complete | 1 | Déduit, pied d'appel : règle de Cedric |
 | Atwist | Un pied, comme l'aerial | Gauche | Aucune | Complete | 1 | Déduit |
 | Full | Punch ou pop (deux pieds) | les deux | Aucune | Complete | 1 | Solide |
-| Gainer | Swing (un pied) | Gauche | Aucune | Hyper | 0 | À confirmer : frappe droite si gainer flash |
+| Gainer | Swing (un pied) | Gauche | Aucune | Hyper | 0 | Confirmé par Cedric |
 | Cork | Swing (un pied) | Gauche | Aucune | Complete | 1 | Déduit |
 | Aerial | Un pied, sans les mains | Gauche | Aucune | Hyper | 0 | Déduit |
-| Webster | Swing vers l'avant (un pied) | Gauche ou droit | Aucune | Turbo | 0 | À confirmer : pied d'appel |
-| Lotus | Swing (un pied) | À confirmer | À confirmer | Complete | 0 | À confirmer : pied d'appel et frappe |
-| Scoot | Deux pieds (double appui), une main au sol | les deux | Aucune | Complete | 0 | Appel : règle de Cedric ; arrivée à confirmer |
-| MasterScoot | Un pied, deux mains au sol | Droit (le gauche se pose parfois) | Aucune | Complete | 0 | Appel : règle de Cedric ; arrivée à confirmer |
+| Webster | Front parti d'une jambe | Peu importe | Aucune | Turbo | 0 | Confirmé par Cedric |
+| Lotus | Swing (un pied) | Gauche | Les deux ensemble, comme un dleg | Complete | 0 | Confirmé par Cedric |
+| Scoot | Deux pieds (double appui), une main au sol | Les deux | Aucune | Complete | 0 | Confirmé par Cedric |
+| MasterScoot | Un pied, deux mains au sol | Droit (le gauche se pose parfois) | Aucune | Complete | 0 | Confirmé par Cedric |
 | Machine | Un pied, mains au sol | Droit | Aucune | Complete | 0 | Déduit |
 | Spyder | Raiz à plat (un pied, sans les mains) | Droit | Aucune | Complete | 0 | Déduit |
 | Gumbi | Un pied, mains au sol | Droit | Aucune | Complete | 0 | Déduit |
-| Atwist Gumbi | Un pied, comme l'aerial, fin main au sol | Gauche | Aucune | Complete | 1 | À confirmer : main(s) au sol |
+| Atwist Gumbi | Un pied, comme l'aerial, fin deux mains au sol | Gauche | Aucune | Complete | 1 | Confirmé par Cedric |
 | Double Btwist | Un pied, axe à plat | Gauche | Aucune | Complete | 2 | Déduit, pied d'appel : règle de Cedric |
 | Double Full | Punch ou pop (deux pieds) | les deux | Aucune | Complete | 2 | Solide |
 | Double Cork | Swing (un pied) | Gauche | Aucune | Complete | 2 | Déduit |
 | Double Atwist | Un pied, comme l'aerial | Gauche | Aucune | Complete | 2 | Déduit |
-| Cheat 720 twist | Raiz (un pied, sans les mains) | Droit | Aucune | Complete | 2 | Appel : règle de Cedric |
-| Snapuswipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Complete | 2 | Appel : règle de Cedric ; jambe déduite |
+| Cheat 720 twist | Raiz (un pied, sans les mains) | Droit | Aucune | Complete | 2 | Confirmé par Cedric |
+| Snapuswipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Complete | 2 | Confirmé par Cedric ; jambe déduite |
 | Cart | Un pied, deux mains au sol | Gauche | Aucune | Hyper | 0 | Déduit |
-| Cart-off | Un pied, mains au sol | Gauche | Aucune | Complete | 0 | À confirmer : aucune source trouvée |
 | Flash Kick | Punch (deux pieds) | les deux | Droite (flash) | Hyper | 0 | Déduit |
-| Butterfly Kick | Un pied, axe à plat | Gauche | À confirmer | Hyper | 0 | À confirmer : les deux jambes passent en cercle |
-| GMS | Un pied, sans les mains | Droit | À confirmer | Hyper | 0 | À confirmer : Grand Master Swipe ou Scoot ? |
-| Reversao | Un pied, mains au sol | Droit | À confirmer | Mega | 1 | À confirmer : pied d'appel et frappe |
+| Butterfly Kick | Un pied, axe à plat | Gauche | Aucune (acro) | Hyper | 0 | Confirmé par Cedric |
+| GMS | Un pied, sans les mains | Droit | Droite (swipe) | Hyper | 0 | Confirmé par Cedric : Grand Master Swipe ; jambe déduite |
+| Reversao | Un pied, deux mains au sol | Droit | Droite (scissor / axe kick) | Mega | 1 | Confirmé par Cedric |
 | Dleg | Deux pieds | les deux | Les deux ensemble | Complete | 0 | Déduit |
 | Janitor | Deux pieds, rotation à plat | les deux | Aucune | Complete | 0 | Déduit |
 | Back Sweep | Au sol, sans saut | Appui droit | Gauche (balayage talon) | Hyper | 0 | Déduit |
 | Front Sweep | Au sol, sans saut | Appui gauche | Droite (balayage) | Complete | 0 | Déduit |
 | Arabian | Punch (deux pieds) | les deux | Aucune | Turbo | 0 | Solide |
 
-- **Solide** : Loopkicks et le tableau concordent. **Déduit** : logique, aucune page ne le dit. **À confirmer** : ne jamais s'en servir pour corriger quelqu'un ; décrire et demander.
+- **Confirmé par Cedric** : fait foi. **Solide** : Loopkicks et le tableau concordent. **Déduit** : logique, aucune page ne le dit ; ne pas s'en servir pour corriger quelqu'un, décrire et demander.
+- GMS = Grand Master Swipe. Webster = un front parti d'une jambe. Butterfly kick : pas vraiment un kick, une acro, l'équivalent du gainer pour le flat spin [C].
+- « Cart-off » : c'est une roue, l'appeler cart [C]. D'après le tableau, elle peut arriver en Hyper ou en Complete.
 - Pop 360 : arrivée Turbo de base ; en version hyper (« 360 hyper »), l'arrivée devient Hyper.
 - Cheat 720 (kick) et Cheat 720 twist (raiz avec une vrille de plus) sont deux figures sans rapport.
 - La colonne Vrilles suit la convention du tableau. Pour les kicks, elle ne se compare pas au nombre de degrés, et les Pop sont comptés un de plus que les Cheat du même nom (point à confirmer). Pour les corks, b-twists et fulls, c'est le nombre de vrilles compté en vidéo.

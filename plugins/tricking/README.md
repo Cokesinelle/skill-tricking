@@ -6,7 +6,7 @@ Aide Claude à analyser des vidéos de tricking : compter les vrilles image par 
 
 - `skills/analyse-tricking/SKILL.md` : la méthode
 - `skills/analyse-tricking/references/regles.md` : les règles pour nommer les figures
-- `skills/analyse-tricking/references/tricks.md` : 53 tricks avec appel, jambe qui frappe et arrivée, plus les stances, transitions et variations
+- `skills/analyse-tricking/references/tricks.md` : 52 tricks avec appel, jambe qui frappe et arrivée, plus les stances, transitions et variations
 - `skills/analyse-tricking/references/bareme.md` : le barème de classement
 - `skills/analyse-tricking/scripts/planche.py` : transforme un passage de vidéo en planches d'images horodatées
 
