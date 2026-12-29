@@ -83,8 +83,8 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 | Double Full | Punch ou pop (deux pieds) | les deux | Aucune | Complete | 2 | Solide |
 | Double Cork | Swing (un pied) | Gauche | Aucune | Complete | 2 | Déduit |
 | Double Atwist | Un pied, comme l'aerial | Gauche | Aucune | Complete | 2 | Déduit |
-| Cheat 720 twist | Raiz (un pied, sans les mains) | Droit | Aucune | Complete | 2 | À confirmer : pied d'appel |
-| Snapuswipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Complete | 2 | À confirmer : pied d'appel et jambe |
+| Cheat 720 twist | Raiz (un pied, sans les mains) | Droit | Aucune | Complete | 2 | Appel : règle de Cedric |
+| Snapuswipe | Raiz (un pied, sans les mains) | Droit | Droite (swipe) | Complete | 2 | Appel : règle de Cedric ; jambe déduite |
 | Cart | Un pied, deux mains au sol | Gauche | Aucune | Hyper | 0 | Déduit |
 | Cart-off | Un pied, mains au sol | Gauche | Aucune | Complete | 0 | À confirmer : aucune source trouvée |
 | Flash Kick | Punch (deux pieds) | les deux | Droite (flash) | Hyper | 0 | Déduit |
