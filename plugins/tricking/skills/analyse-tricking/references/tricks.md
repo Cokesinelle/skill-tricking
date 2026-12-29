@@ -102,7 +102,7 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 - « Cart-off » : c'est une roue, l'appeler cart [C]. D'après le tableau, elle peut arriver en Hyper ou en Complete.
 - Pop 360 : arrivée Turbo de base ; en version hyper (« 360 hyper »), l'arrivée devient Hyper.
 - Cheat 720 (kick) et Cheat 720 twist (raiz avec une vrille de plus) sont deux figures sans rapport.
-- La colonne Vrilles suit la convention du tableau. Pour les kicks, elle ne se compare pas au nombre de degrés, et les Pop sont comptés un de plus que les Cheat du même nom (point à confirmer). Pour les corks, b-twists et fulls, c'est le nombre de vrilles compté en vidéo.
+- La colonne Vrilles suit la convention du tableau. Pour les kicks, elle ne se compare pas au nombre de degrés, et les Pop sont comptés un de plus que les Cheat du même nom [C]. Pour les corks, b-twists et fulls, c'est le nombre de vrilles compté en vidéo.
 
 ## Variations
 
