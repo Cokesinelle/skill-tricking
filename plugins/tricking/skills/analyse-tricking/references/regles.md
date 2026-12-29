@@ -54,12 +54,13 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 
 - **Kick en round** : vrille à gauche = frappe droite ; vrille à droite = frappe gauche. Exceptions connues : le 360 hyper (pop 360) ; un kick de l'autre jambe n'est pas forcément une erreur.
 - **Hyper** : la jambe se replie après la frappe. **Swipe** : elle reste tendue. Ne concerne pas le sideswipe ni le snapuswipe.
-- **Cheat** : part de son propre appel. **Vanish** : enchaîné juste après un autre trick.
+- **Cheat** : part de son propre appel. **Vanish** : enchaîné juste après un autre trick. Pour nommer un kick, le vanish vaut un cheat : avec **un tour**, c'est un **vanish 900**, pas un tornado [C].
 - **Cheat 1260 double** : deux frappes ; cheat 1260 : une seule.
 - **720 double** : deux frappes de la même jambe, torse droit.
 - **Windex** : raiz shuriken cutter, mêmes jambes que le 720 double mais corps couché. Vrille à gauche : appel droit, deux frappes gauches. Vrille à droite : tout s'inverse.
 - **Sideswipe** : position de raiz, corps à l'**horizontale**. **GMS** (grand master swipe) : axe d'**aerial**, la tête passe en bas, le bassin et les jambes passent au-dessus.
 - **Jackknife** : deux frappes avec deux jambes différentes. Ce n'est pas un windex.
+- **Hyperhook** (exemple : full hyperhook) : on tape avec la **jambe de hook** (gauche si on tourne à gauche, droite si on tourne à droite) et on arrive en stance **hyper** [C].
 - **Btwist hyper** : à la réception, l'autre jambe reste repliée devant.
 
 ## Abréviations dans les titres
@@ -78,6 +79,9 @@ Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. V
 
 | Pris pour | C'était | Vérifier |
 |---|---|---|
+| Raiz | B-twist | Vidéo qui commence en plein appel : trouver d'abord le sens de vrille, puis le pied d'appel. Vrille à droite : pied droit = b-twist, pied gauche = raiz [C] |
+| Vanish tornado | Vanish 900 | Le vanish compte comme un cheat : un tour = 900 [C] |
+| Full swipe | Full hyperhook | La jambe tendue en l'air à la fin est la jambe de hook, arrivée en hyper [C] |
 | Boneless → b-twist | B-twist (vanish, qu'on ne cite pas) | Même ordre de pieds que le boneless, mais la figure qui suit est un b-twist [C] |
 | GMS | Sideswipe | L'axe : corps à l'horizontale, position de raiz = sideswipe ; tête en bas, bassin et jambes au-dessus, axe d'aerial = GMS [C]. Départ jambe droite (vrille à gauche), sans les mains, corps couché, la droite frappe tendue et se repose. Ne pas voir un tour complet en l'air ne suffit pas à écarter le sideswipe |
 | Carry 900 | Wrap 900 | Le pied d'appui après l'arrivée en hyper : il reste posé = wrap ; il fait un sursaut vers semi = carry |
