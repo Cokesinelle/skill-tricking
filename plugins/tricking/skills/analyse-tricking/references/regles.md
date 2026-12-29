@@ -47,7 +47,7 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 | Punch | Deux pieds, rebond immédiat |
 | Pop | Un pied puis l'autre, départ deux pieds |
 | Vanish | Pieds posés puis décollés dans le même ordre. Vrille à gauche : pose gauche, pose droite, lève gauche [C] |
-| Boneless, « vanish droite gauche » | Un vanish parti de la position hyper, donc l'ordre inverse. Vrille à gauche : pose droite, pose gauche, lève droite. Vrille à droite : tout s'inverse. Ce qui suit un boneless : seulement un swing kick, un cork ou un gainer [C] |
+| Boneless, « vanish droite gauche » | Un vanish parti de la position hyper, donc l'ordre inverse. Vrille à gauche : pose droite, pose gauche, lève droite. Vrille à droite : tout s'inverse. Ce qui suit un boneless : seulement un swing kick, un cork ou un gainer. Même ordre de pieds devant un b-twist : c'est un « vanish b-twist », et on ne cite pas la transition, on dit juste b-twist [C] |
 | Reversal | Pieds décollés dans l'ordre inverse |
 
 ## Kicks [C]
@@ -77,6 +77,8 @@ Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. V
 
 | Pris pour | C'était | Vérifier |
 |---|---|---|
+| Boneless → b-twist | B-twist (vanish, qu'on ne cite pas) | Même ordre de pieds que le boneless, mais la figure qui suit est un b-twist [C] |
+| GMS | Sideswipe | Départ jambe droite (vrille à gauche), sans les mains, corps couché, la droite frappe tendue et se repose. Ne pas voir un tour complet en l'air ne suffit pas à écarter le sideswipe |
 | Carry 900 | Wrap 900 | Le pied d'appui après l'arrivée en hyper : il reste posé = wrap ; il fait un sursaut vers semi = carry |
 | B-twist → roue → cork → gainer → triple | 540 kick → roue → full → gainer switch → triple cork | Kick ou non dans la première figure ; après une roue, départ deux pieds = full ; jambe de réception du gainer |
 | Masterscoot | Roue | Une seule jambe haute et l'autre pliée = masterscoot ; les deux jambes passent en l'air = roue. La hauteur d'une seule jambe ne suffit pas |
