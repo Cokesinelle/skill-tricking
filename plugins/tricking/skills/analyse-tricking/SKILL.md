@@ -16,7 +16,7 @@ Une figure n'est comptée que si les images le montrent. Un titre, une légende,
 3. **Planche fine** pour chaque figure, à 30 images/s, zoomée sur la personne : `python scripts/planche.py video.mp4 --debut 4:51 --duree 0.9 --cadre 0.5:0.6:0.25:0.2 --sortie dossier`
    Une planche par figure, de l'appel jusqu'à une demi-seconde après la réception. Si la personne sort du cadre (caméra qui suit), ajouter `--cadre-fin x:y` : le cadre glisse du début à la fin du passage.
 4. **Compter** (ci-dessous), figure par figure.
-5. **Nommer** avec [references/regles.md](references/regles.md).
+5. **Nommer** avec [references/regles.md](references/regles.md), puis vérifier l'appel, la jambe qui frappe et l'arrivée dans [references/tricks.md](references/tricks.md) (52 tricks, stances, transitions, variations).
 6. **Classer**, si demandé, avec [references/bareme.md](references/bareme.md).
 
 Le script a besoin de ffmpeg et ffprobe (PATH, `--ffmpeg dossier` ou variable `FFMPEG_DIR`). Il se trouve dans le dossier de ce skill.
@@ -36,6 +36,8 @@ Le script a besoin de ffmpeg et ffprobe (PATH, `--ffmpeg dossier` ou variable `F
 | P D P D P (D) | D P D P D (P) | 2, dub | 0,55 à 0,69 s |
 | P D P D P D P (D) | D P D P D P D (P) | 3, triple | 0,73 à 0,82 s |
 
+« Cork, dub, triple » sont ici des nombres de vrilles. Le nom dépend ensuite de l'appel : deux vrilles avec un départ deux pieds = double full.
+
 Ces temps viennent d'une trentaine de figures de quelques tricksters, à vitesse réelle : un repère, pas une loi. Entre 0,69 et 0,73 s, le temps ne dit rien. Sur un ralenti, seul le rapport entre les figures compte ; si le ralenti tombe au milieu d'une figure (corps suspendu, mouvement qui se fige), ne pas utiliser le temps.
 
 **Suite et temps d'accord** → sûr si tout est net, probable sinon.
@@ -47,7 +49,7 @@ Exemple, triple : pied d'appel au sol, de dos (ne compte pas) → P D P D P D P 
 
 **Départ de profil** : prendre la première face nette qui suit, P ou D, et le signaler. **Figure coupée** au début ou à la fin : ne pas la compter, écrire « coupée ».
 **Haut imprimé d'un seul côté** : le meilleur repère, le motif apparaît et disparaît à chaque tour.
-**Haut sombre ou torse caché** : visage, abdos, bras croisés devant = P ; omoplates, fesses = D ; cheveux seuls ou plantes des pieds = « ? ».
+**Haut sombre ou torse caché** : visage, abdos, bras croisés devant = P ; omoplates, fesses = D ; cheveux seuls ou plantes des pieds = « ? ». Personne de moins de 100 pixels de haut et sans repère devant/dos : « indécis ».
 **Figure très rare** (quad, triple juste après un autre gros cork) : l'annoncer seulement si la suite est nette et le temps d'accord. Sinon donner le nombre le plus bas et dire « peut-être plus ».
 
 ## Réponse attendue
@@ -76,6 +78,7 @@ L'utilisateur pratique souvent : son avis sur le nom d'une figure fait foi. Pour
 Quand on cherche « tel set up → telle figure » dans beaucoup de vidéos :
 1. Écrire les critères visibles avant de regarder : mains au sol (0, 1, 2), hauteur des jambes, axe, appel un ou deux pieds, vrilles.
 2. Lire les titres, légendes et textes à l'écran pour trier (abréviations dans regles.md), sans les prendre pour des preuves.
+   Regarder aussi ce qui suit le saut : une célébration signale souvent une grande première.
 3. Aperçu à 6 images/s. À 2 images/s, un set up passe inaperçu : « pas trouvé » n'y vaut rien.
 4. Vérifier le set up **et** la figure à 30 images/s, puis montrer le clip : vitesse normale, puis ralenti.
 5. Le set up est la figure juste avant (avec sa transition), pas la première du combo. Donner aussi le combo entier.

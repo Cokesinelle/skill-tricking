@@ -1,6 +1,6 @@
 {
   "name": "tricking",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Compter les vrilles, nommer les figures et comparer le niveau de tricksters à partir de vidéos",
   "author": { "name": "Cedric" },
   "keywords": ["tricking", "video", "cork", "acrobaties"]
