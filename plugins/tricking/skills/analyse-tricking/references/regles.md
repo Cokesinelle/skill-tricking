@@ -16,7 +16,7 @@ Noter : sens de la vrille, pied d'appel (un ou deux pieds), jambe de chaque frap
 | Quad cork | Quatre vrilles, très rare : vérifier d'abord que ce n'est pas un triple |
 | Full | Axe de **salto**, départ des **deux pieds** ; roue puis saut des deux pieds = full, pas cork, quel que soit le nombre de vrilles (double full, triple full) [C] |
 | B-twist | Axe **horizontal**, à plat. Départ **un pied** : jambe gauche si on tourne à gauche, droite si on tourne à droite [C] |
-| Dub dub dub | Trois dubs de suite, reliés par des swings [C] |
+| Dub dub dub | Trois dubs de suite. La transition entre eux est libre : swing ou presque n'importe quelle autre [C] |
 
 ## Set ups
 
