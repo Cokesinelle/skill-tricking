@@ -28,7 +28,7 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 |---|---|
 | Roue, « cart » | Latérale, mains au sol, **les deux jambes** passent l'une après l'autre au-dessus du bassin [L]. Très souvent suivie d'un full (« cart full ») [C] |
 | Scoot | Bas, départ genou plié, on pousse avec **les deux pieds** (double appui au sol) [C], **une** main au sol, la jambe traverse [L][C] |
-| Masterscoot | Scoot à deux mains [L]. Torse penché, presque à plat ; une jambe peut monter très haut pendant que **l'autre reste pliée** contre le corps, puis retour accroupi face au sol (vu sur un exemple nommé par Cedric) |
+| Masterscoot | Scoot à deux mains [L]. En principe **un seul pied d'appui**, le droit si on tourne à gauche, avec les deux mains au sol ; l'autre pied se pose parfois, ce n'est pas ce qui l'exclut [C]. Torse penché, presque à plat ; une jambe peut monter très haut pendant que **l'autre reste pliée** contre le corps, puis retour accroupi face au sol (vu sur un exemple nommé par Cedric) |
 | Raiz | Sans les mains, sauf si on précise « touchdown » [C] |
 | Touchdown raiz, « TD raiz » | Raiz avec une main posée [L]. Set up courant des gros corks ; souvent pris à tort pour un scoot [C] |
 | Gainer switch | Salto arrière parti en swing, donc sur **une jambe**, réception sur **la même jambe** ; la suite n'est pas forcément un swing [C]. Comparer la jambe d'appel et la jambe de réception |

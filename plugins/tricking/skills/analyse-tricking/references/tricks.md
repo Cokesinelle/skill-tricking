@@ -74,7 +74,7 @@ Kicks : 540, 900 et 1260 frappent en **round**, jambe droite. 720, 1080 et 1440 
 | Webster | Swing vers l'avant (un pied) | Gauche ou droit | Aucune | Turbo | 0 | À confirmer : pied d'appel |
 | Lotus | Swing (un pied) | À confirmer | À confirmer | Complete | 0 | À confirmer : pied d'appel et frappe |
 | Scoot | Deux pieds (double appui), une main au sol | les deux | Aucune | Complete | 0 | Appel : règle de Cedric ; arrivée à confirmer |
-| MasterScoot | Un pied, deux mains au sol | Droit | Aucune | Complete | 0 | À confirmer : pied d'appel et arrivée |
+| MasterScoot | Un pied, deux mains au sol | Droit (le gauche se pose parfois) | Aucune | Complete | 0 | Appel : règle de Cedric ; arrivée à confirmer |
 | Machine | Un pied, mains au sol | Droit | Aucune | Complete | 0 | Déduit |
 | Spyder | Raiz à plat (un pied, sans les mains) | Droit | Aucune | Complete | 0 | Déduit |
 | Gumbi | Un pied, mains au sol | Droit | Aucune | Complete | 0 | Déduit |
