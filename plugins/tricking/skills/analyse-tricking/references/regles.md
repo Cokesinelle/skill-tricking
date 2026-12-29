@@ -39,6 +39,7 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 | Transition | Repère |
 |---|---|
 | Swing (swingthrough) | La jambe en l'air dépasse la jambe d'appui d'une traite |
+| Frontswing | Ce qui suit une arrivée en **semi** : semi → frontswing → raiz, par exemple [C]. Même pied qu'en hyper : regarder l'orientation à l'arrivée avant de dire wrap |
 | Swing chaîne | Plusieurs swings enchaînés, figure → swing → figure → swing [C] |
 | Missleg | La jambe descend puis rebondit sans toucher le sol |
 | Wrap | La jambe extérieure passe derrière la jambe d'appui. Arrivée en hyper et **la jambe d'appui ne bouge pas** : c'est un wrap, même si le pied pivote sur place [C] |
@@ -60,7 +61,8 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 - **Windex** : raiz shuriken cutter, mêmes jambes que le 720 double mais corps couché. Vrille à gauche : appel droit, deux frappes gauches. Vrille à droite : tout s'inverse.
 - **Sideswipe** : position de raiz, corps à l'**horizontale**. **GMS** (grand master swipe) : axe d'**aerial**, la tête passe en bas, le bassin et les jambes passent au-dessus.
 - **Jackknife** : deux frappes avec deux jambes différentes. Ce n'est pas un windex.
-- **Hyperhook** (exemple : full hyperhook) : on tape avec la **jambe de hook** (gauche si on tourne à gauche, droite si on tourne à droite) et on arrive en stance **hyper** [C].
+- **Hyperhook** (exemple : full hyperhook) : on tape avec la **jambe de hook** (gauche si on tourne à gauche, droite si on tourne à droite) et on arrive en stance **hyper** [C]. Un raiz hyperhook peut aussi arriver en **semi** (exemple nommé par Cedric) [C].
+- **Après un swing, jamais un b-twist** : appel en swing = cork, gainer ou swing kick, même si le corps paraît à plat [C].
 - **Btwist hyper** : à la réception, l'autre jambe reste repliée devant.
 
 ## Abréviations dans les titres
@@ -79,6 +81,9 @@ Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. V
 
 | Pris pour | C'était | Vérifier |
 |---|---|---|
+| Swing b-twist hyperhook | Swing cork shuriken cutter | Un swing juste avant exclut le b-twist [C] |
+| Wrap raiz | Frontswing raiz | Arrivée en semi (face au sens du combo) = frontswing ; arrivée en hyper (de dos vers l'intérieur) = wrap [C] |
+| TD raiz, masterscoot | GMS | Appel comme un raiz, tête en bas, une jambe très haute, fin basse avec les mains près du sol [C] |
 | Raiz | B-twist | Vidéo qui commence en plein appel : trouver d'abord le sens de vrille, puis le pied d'appel. Vrille à droite : pied droit = b-twist, pied gauche = raiz [C] |
 | Vanish tornado | Vanish 900 | Le vanish compte comme un cheat : un tour = 900 [C] |
 | Full swipe | Full hyperhook | La jambe tendue en l'air à la fin est la jambe de hook, arrivée en hyper [C] |

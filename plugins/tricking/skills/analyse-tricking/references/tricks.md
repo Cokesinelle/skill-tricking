@@ -23,6 +23,7 @@ Si la transition vue n'est pas possible depuis la stance supposée, relire l'arr
 | Transition | Possible depuis |
 |---|---|
 | Swing | Complete, Mega |
+| Frontswing | Semi |
 | Punch | Complete, Turbo |
 | Skip | Complete, Mega, Turbo |
 | Wrap | Hyper |
@@ -35,7 +36,7 @@ Si la transition vue n'est pas possible depuis la stance supposée, relire l'arr
 | Reversal (Pied droit) | Hyper, Semi |
 | Reversal (Pied gauche) | Mega |
 
-Vanish, Pop : l'ordre entre parenthèses est l'ordre de pose des pieds. Descriptions : regles.md. Après un boneless, seulement un swing kick, un cork ou un gainer [C] ; devant un b-twist, le même ordre de pieds est un vanish, qu'on ne cite pas. Boneless et vanish droite gauche sont la même transition [C].
+Vanish, Pop : l'ordre entre parenthèses est l'ordre de pose des pieds. Descriptions : regles.md. Après un boneless, seulement un swing kick, un cork ou un gainer [C] ; après un swing, jamais un b-twist [C] ; devant un b-twist, le même ordre de pieds est un vanish, qu'on ne cite pas. Boneless et vanish droite gauche sont la même transition [C].
 
 ## Tricks
 
