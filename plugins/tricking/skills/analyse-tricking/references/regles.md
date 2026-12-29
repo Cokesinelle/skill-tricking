@@ -41,13 +41,13 @@ Le set up est ce qui précède et lance la figure : set up → transition → fi
 | Swing (swingthrough) | La jambe en l'air dépasse la jambe d'appui d'une traite |
 | Swing chaîne | Plusieurs swings enchaînés, figure → swing → figure → swing [C] |
 | Missleg | La jambe descend puis rebondit sans toucher le sol |
-| Wrap | La jambe extérieure passe derrière la jambe d'appui |
-| Carrythrough, « carry » | Un pied, avec pivot ou pas d'ajustement |
+| Wrap | La jambe extérieure passe derrière la jambe d'appui. Arrivée en hyper et **la jambe d'appui ne bouge pas** : c'est un wrap, même si le pied pivote sur place [C] |
+| Carrythrough, « carry » | Un pied, avec pivot ou pas d'ajustement. Arrivée en hyper **puis un sursaut** qui amène en position de semi ; sans sursaut, c'est un wrap [C] |
 | Skip | Saut d'une jambe à l'autre, avec une rotation en twist de 90 à 180° [C] |
 | Punch | Deux pieds, rebond immédiat |
 | Pop | Un pied puis l'autre, départ deux pieds |
 | Vanish | Pieds posés puis décollés dans le même ordre. Vrille à gauche : pose gauche, pose droite, lève gauche [C] |
-| Boneless, « vanish droite gauche » | Un vanish parti de la position hyper, donc l'ordre inverse. Vrille à gauche : pose droite, pose gauche, lève droite. Vrille à droite : tout s'inverse [C] |
+| Boneless, « vanish droite gauche » | Un vanish parti de la position hyper, donc l'ordre inverse. Vrille à gauche : pose droite, pose gauche, lève droite. Vrille à droite : tout s'inverse. Ce qui suit un boneless : seulement un swing kick, un cork ou un gainer [C] |
 | Reversal | Pieds décollés dans l'ordre inverse |
 
 ## Kicks [C]
@@ -77,6 +77,7 @@ Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. V
 
 | Pris pour | C'était | Vérifier |
 |---|---|---|
+| Carry 900 | Wrap 900 | Le pied d'appui après l'arrivée en hyper : il reste posé = wrap ; il fait un sursaut vers semi = carry |
 | B-twist → roue → cork → gainer → triple | 540 kick → roue → full → gainer switch → triple cork | Kick ou non dans la première figure ; après une roue, départ deux pieds = full ; jambe de réception du gainer |
 | Masterscoot | Roue | Une seule jambe haute et l'autre pliée = masterscoot ; les deux jambes passent en l'air = roue. La hauteur d'une seule jambe ne suffit pas |
 | Triple cork | Triple full | L'appel : une jambe, en swing = cork ; deux pieds = full, même si tout le reste est pareil [C] |
