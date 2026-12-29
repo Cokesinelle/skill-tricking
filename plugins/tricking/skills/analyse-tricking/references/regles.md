@@ -1,0 +1,86 @@
+# Règles pour nommer les figures
+
+Deux sources, dans cet ordre : **[C]** règles données par Cedric, trickster ; **[L]** [Loopkicks](https://www.loopkickstricking.com/tricktionary). Les noms varient selon les scènes : en cas de doute, décrire la figure et demander.
+
+## Avant de nommer
+
+Noter : sens de la vrille, pied d'appel (un ou deux pieds), jambe de chaque frappe, axe du corps, pied de réception. Si le pied d'appel est hors cadre, écrire « indéterminé ». Un titre de vidéo peut être faux.
+
+## Corks et fulls
+
+| Figure | Repère |
+|---|---|
+| Cork | Départ sur **un pied**, une vrille [L] |
+| Double cork, « dub » | Deux vrilles [L] |
+| Triple cork | Trois vrilles [L] |
+| Quad cork | Quatre vrilles, très rare : vérifier d'abord que ce n'est pas un triple |
+| Full | Axe de **salto**, départ des **deux pieds** ; roue puis saut des deux pieds = full, pas cork, quel que soit le nombre de vrilles (double full, triple full) [C] |
+| B-twist | Axe **horizontal**, à plat. Départ **un pied** : jambe gauche si on tourne à gauche, droite si on tourne à droite [C] |
+| Dub dub dub | Trois dubs de suite, reliés par des swings [C] |
+
+## Set ups
+
+Le set up est ce qui précède et lance la figure : set up → transition → figure. **Un autre trick peut être un set up** (cork → swing → triple) [C]. Deux set ups différents devant la même figure comptent pour deux.
+
+| Set up | Repère |
+|---|---|
+| Roue, « cart » | Latérale, mains au sol, les jambes passent **au-dessus** du bassin [L] |
+| Scoot | Bas, départ genou plié, **une** main au sol, la jambe traverse [L][C] |
+| Masterscoot | Scoot à deux mains [L] |
+| Raiz | Sans les mains, sauf si on précise « touchdown » [C] |
+| Touchdown raiz, « TD raiz » | Raiz avec une main posée [L]. Set up courant des gros corks ; souvent pris à tort pour un scoot [C] |
+| Gainer switch | Salto arrière parti en swing, donc sur **une jambe**, réception sur **la même jambe** ; la suite n'est pas forcément un swing [C]. Comparer la jambe d'appel et la jambe de réception |
+| J-step, pivot step | Pas d'élan, cités sans description par Loopkicks : décrire |
+
+## Transitions [L]
+
+| Transition | Repère |
+|---|---|
+| Swing (swingthrough) | La jambe en l'air dépasse la jambe d'appui d'une traite |
+| Swing chaîne | Plusieurs swings enchaînés, figure → swing → figure → swing [C] |
+| Missleg | La jambe descend puis rebondit sans toucher le sol |
+| Wrap | La jambe extérieure passe derrière la jambe d'appui |
+| Carrythrough | Un pied, avec pivot ou pas d'ajustement |
+| Punch | Deux pieds, rebond immédiat |
+| Pop | Un pied puis l'autre, départ deux pieds |
+| Vanish | Pieds posés puis décollés dans le même ordre |
+| Reversal | Pieds décollés dans l'ordre inverse |
+
+## Kicks [C]
+
+- **Kick en round** : vrille à gauche = frappe droite ; vrille à droite = frappe gauche. Exceptions connues : le 360 hyper (pop 360) ; un kick de l'autre jambe n'est pas forcément une erreur.
+- **Hyper** : la jambe se replie après la frappe. **Swipe** : elle reste tendue. Ne concerne pas le sideswipe ni le snapuswipe.
+- **Cheat** : part de son propre appel. **Vanish** : enchaîné juste après un autre trick.
+- **Cheat 1260 double** : deux frappes ; cheat 1260 : une seule.
+- **720 double** : deux frappes de la même jambe, torse droit.
+- **Windex** : raiz shuriken cutter, mêmes jambes que le 720 double mais corps couché. Vrille à gauche : appel droit, deux frappes gauches. Vrille à droite : tout s'inverse.
+- **Jackknife** : deux frappes avec deux jambes différentes. Ce n'est pas un windex.
+- **Btwist hyper** : à la réception, l'autre jambe reste repliée devant.
+
+## Abréviations dans les titres
+
+| Écrit | Veut dire |
+|---|---|
+| TC, dubC | Triple cork, double cork |
+| dubB | Double b-twist |
+| TD raiz, tdr | Touchdown raiz |
+| S, ml, vns | Swing, missleg, vanish |
+| cart | Roue |
+
+Lues dans les titres de Cedric ; seul « TD raiz » a été expliqué par lui. Vérifier sur les images.
+
+## Confusions déjà vues
+
+| Pris pour | C'était | Vérifier |
+|---|---|---|
+| B-twist → roue → cork → gainer → triple | 540 kick → roue → full → gainer switch → triple cork | Kick ou non dans la première figure ; après une roue, départ deux pieds = full ; jambe de réception du gainer |
+| Masterscoot → triple cork | Roue → triple full | Jambes à la verticale = roue ; elles restent basses = masterscoot. Puis départ un pied ou deux pieds |
+| Scoot → cork | Roue → wrap full | Vidéo de loin : zoomer sur les mains de la première figure et l'appel de la seconde |
+| Scoot | TD raiz | Une main au sol ne suffit pas. Hanches hautes, corps renversé, jambes qui passent en l'air = TD raiz ; assis bas, jambe qui balaie près du sol = scoot. Sinon écrire « TD raiz ou scoot » et demander |
+| Scoot + vanish 900 | Roue + full | Départ un pied ou deux pieds |
+| B-twist | Full | Axe à plat ou axe de salto ; appel un pied ou deux pieds |
+| Raiz | B-twist, backside 900 | Axe et pied d'appel |
+| Cork | Gainer semi, swing 900 | Nombre de vrilles, présence d'un kick |
+| Barani | Punch front | Départ deux pieds, salto avant groupé |
+| Transition | Hook au sol | Frappe jambe tendue |
+| Dub | Cork | Suite P/D complète |

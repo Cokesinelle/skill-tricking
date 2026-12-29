@@ -1,0 +1,12 @@
+{
+  "name": "cedric-tricking",
+  "description": "Outils Claude pour analyser le tricking en vidéo",
+  "owner": { "name": "Cedric" },
+  "plugins": [
+    {
+      "name": "tricking",
+      "source": "./plugins/tricking",
+      "description": "Compter les vrilles, nommer les figures et comparer le niveau de tricksters à partir de vidéos"
+    }
+  ]
+}
